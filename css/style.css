@@ -1,3 +1,29 @@
+:root {
+  --warna-primer: #1e8449;
+  --warna-primer-gelap: #145a32;
+  --warna-aksen: #f1c40f;
+  --warna-aksen-gelap: #d4ac0d;
+  --warna-harga: #d35400;
 
+  --bg-halaman: #fffdf7;
+  --bg-kartu: #ffffff;
+  --bg-hero: #fef9e7;
+  --bg-tabel-genap: #f4fbf6;
 
+  --teks-utama: #0f291e;
+  --teks-sekunder: #1f4d36;
+  --teks-putih: #ffffff;
+  --teks-logo: #f9e79f;
+  --border-halus: #cfe3d6;
+  --border-input: #95b8a2;
+  --border-hero: #f7dc6f;
 
+  --font-utama: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --lebar-maksimal: 1100px;
+  --radius-kecil: 6px;
+  --radius-sedang: 10px;
+  --radius-besar: 12px;
+
+  --shadow-header: 0 2px 6px rgba(20, 90, 50, 0.12);
+  --shadow-kartu: 0 2px 5px rgba(20, 90, 50, 0.06);
+}
